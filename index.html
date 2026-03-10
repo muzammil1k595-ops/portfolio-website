@@ -2,94 +2,92 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+
+<!-- 1️⃣ VIEWPORT META TAG -->
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Muzammil Khan | Portfolio</title>
 
 <style>
+
 body{
     margin:0;
     font-family:Arial, Helvetica, sans-serif;
     background:#0d1117;
     color:white;
-    scroll-behavior:smooth;
+}
+
+/* 2️⃣ RESPONSIVE TEXT USING VW */
+h1{
+    font-size:6vw; 
+    margin:10px 0;
+}
+
+h2{
+    color:#38bdf8;
 }
 
 header{
-    padding:60px 20px;
+    padding:40px;
     text-align:center;
     background:#111827;
 }
 
-h1{font-size:42px;margin:10px 0;}
-h2{color:#38bdf8;}
-
 section{
-    padding:60px 10%;
+    padding:50px 10%;
 }
 
 .card{
     background:#161b22;
-    padding:25px;
+    padding:20px;
     margin:20px 0;
-    border-radius:12px;
-    transition:0.3s ease;
+    border-radius:10px;
 }
 
-.card:hover{
-    transform:translateY(-5px);
-    box-shadow:0 10px 25px rgba(0,0,0,0.4);
+/* 3️⃣ RESPONSIVE IMAGE USING MAX-WIDTH */
+img{
+    max-width:100%;
+    height:auto;
+    border-radius:10px;
 }
 
+/* Skills section */
 .skills{
     display:flex;
     flex-wrap:wrap;
 }
 
 .skills span{
-    display:inline-block;
     background:#1f2937;
     padding:10px 15px;
     margin:8px;
     border-radius:8px;
-    transition:0.3s;
-}
-
-.skills span:hover{
-    background:#38bdf8;
-    color:black;
 }
 
 footer{
     text-align:center;
-    padding:25px;
+    padding:20px;
     background:#111827;
 }
 
-button{
-    background:#38bdf8;
-    border:none;
-    padding:12px 20px;
-    border-radius:8px;
-    font-weight:bold;
-    cursor:pointer;
-    margin:10px;
-    transition:0.3s;
-}
+/* 4️⃣ MEDIA QUERY */
+@media screen and (max-width: 800px){
 
-button:hover{
-    background:white;
-    color:black;
-}
-
-/* Responsive */
-@media(max-width:768px){
     section{
-        padding:40px 5%;
+        padding:30px 5%;
     }
+
+    .skills{
+        flex-direction:column;
+        align-items:center;
+    }
+
     h1{
-        font-size:30px;
+        font-size:10vw;
     }
+
 }
+
 </style>
 </head>
 
@@ -99,55 +97,36 @@ button:hover{
     <h1>Mohd Muzammil Khan</h1>
     <h3>Aspiring Software Developer</h3>
     <p>Mumbai, India</p>
-    <p>📧 muzammil1k595@gmail.com | 📞 +91-9136277466</p>
-
-    <a href="https://github.com/YOURUSERNAME" target="_blank">
-        <button>GitHub</button>
-    </a>
-
-    <a href="https://linkedin.com/in/YOURUSERNAME" target="_blank">
-        <button>LinkedIn</button>
-    </a>
 </header>
 
 <section>
 <h2>About Me</h2>
 <div class="card">
 <p>
-Aspiring Software Developer with a foundational background in C programming,
-HTML, MS Office, and AutoCAD. Strong problem-solving mindset with the ability
-to learn new technologies quickly and apply them effectively. Highly motivated
-to build a career in software development and contribute to real-world projects.
+Aspiring Software Developer with strong problem-solving skills and
+interest in real-world projects.
 </p>
 </div>
 </section>
 
 <section>
-<h2>Projects</h2>
+<h2>Responsive Image Example</h2>
 
-<div class="card">
-<h3>Banking Management System (C)</h3>
-<p>
-Built a banking system using file handling and modular programming to manage
-account creation, balance tracking, and transactions.
-</p>
-</div>
+<!-- 5️⃣ USING WIDTH PROPERTY -->
+<img src="https://via.placeholder.com/800x400"
+style="width:100%;" alt="Sample Image">
 
-<div class="card">
-<h3>Weather Forecasting System</h3>
-<p>
-Developed using Arduino, DHT11 sensor and C/C++ to collect and process
-weather data for prediction.
-</p>
-</div>
+</section>
 
-<div class="card">
-<h3>Bluetooth Controlled Car</h3>
-<p>
-Designed a miniature car using Arduino UNO, Bluetooth module HC-05 and IR
-remote for wireless control.
-</p>
-</div>
+<section>
+<h2>Picture Element Example</h2>
+
+<!-- 6️⃣ USING PICTURE ELEMENT -->
+<picture>
+<source srcset="https://via.placeholder.com/400x200" media="(max-width: 600px)">
+<source srcset="https://via.placeholder.com/800x400" media="(max-width: 1500px)">
+<img src="https://via.placeholder.com/1000x500" alt="Responsive Image">
+</picture>
 
 </section>
 
@@ -159,26 +138,6 @@ remote for wireless control.
 <span>AutoCAD</span>
 <span>Microsoft Office</span>
 </div>
-</section>
-
-<section>
-<h2>Education</h2>
-
-<div class="card">
-<h3>Bachelor of Engineering (Computer Engineering)</h3>
-<p>Rizvi College of Engineering (2023-Present)</p>
-</div>
-
-<div class="card">
-<h3>Higher Secondary</h3>
-<p>RD National College (2021-2023)</p>
-</div>
-
-<div class="card">
-<h3>Secondary School</h3>
-<p>Cardinal Gracias High School</p>
-</div>
-
 </section>
 
 <footer>
