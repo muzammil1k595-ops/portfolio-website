@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 
-<!-- 1️⃣ VIEWPORT META TAG -->
+<!-- Viewport Meta Tag -->
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>Muzammil Khan | Portfolio</title>
@@ -17,9 +17,9 @@ body{
     color:white;
 }
 
-/* 2️⃣ RESPONSIVE TEXT USING VW */
+/* Responsive Text */
 h1{
-    font-size:6vw; 
+    font-size:6vw;
     margin:10px 0;
 }
 
@@ -44,10 +44,13 @@ section{
     border-radius:10px;
 }
 
-/* 3️⃣ RESPONSIVE IMAGE USING MAX-WIDTH */
-img{
-    max-width:100%;
+/* Responsive Image Styling */
+.responsive-img{
+    width:100%;
+    max-width:500px;
     height:auto;
+    display:block;
+    margin:20px auto;
     border-radius:10px;
 }
 
@@ -55,6 +58,7 @@ img{
 .skills{
     display:flex;
     flex-wrap:wrap;
+    justify-content:center;
 }
 
 .skills span{
@@ -70,20 +74,24 @@ footer{
     background:#111827;
 }
 
-/* 4️⃣ MEDIA QUERY */
-@media screen and (max-width: 800px){
+/* Media Query */
+@media screen and (max-width:800px){
 
     section{
         padding:30px 5%;
     }
 
+    h1{
+        font-size:10vw;
+    }
+
+    .responsive-img{
+        max-width:300px;
+    }
+
     .skills{
         flex-direction:column;
         align-items:center;
-    }
-
-    h1{
-        font-size:10vw;
     }
 
 }
@@ -110,22 +118,13 @@ interest in real-world projects.
 </section>
 
 <section>
-<h2>Responsive Image Example</h2>
+<h2>College Logo</h2>
 
-<!-- 5️⃣ USING WIDTH PROPERTY -->
-<img src="https://via.placeholder.com/800x400"
-style="width:100%;" alt="Sample Image">
-
-</section>
-
-<section>
-<h2>Picture Element Example</h2>
-
-<!-- 6️⃣ USING PICTURE ELEMENT -->
+<!-- Picture Element -->
 <picture>
-<source srcset="https://via.placeholder.com/400x200" media="(max-width: 600px)">
-<source srcset="https://via.placeholder.com/800x400" media="(max-width: 1500px)">
-<img src="https://via.placeholder.com/1000x500" alt="Responsive Image">
+    <source srcset="college.png" media="(max-width: 600px)">
+    <source srcset="college.png" media="(max-width: 1200px)">
+    <img src="college.png" alt="College Logo" class="responsive-img">
 </picture>
 
 </section>
